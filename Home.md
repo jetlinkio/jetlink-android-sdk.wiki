@@ -1,8 +1,6 @@
 # Jetlink Android SDK
 ![Jetlink](https://app.jetlink.io/Assets/custom/img/jetlink_logo.png)
 
-------------------------------------------------------------------------------------
-
 # JetLink Android SDK Integration Steps
 ### 1. Add dependencies to our app module's Gradle file. (project/app/build.gradle)
 
