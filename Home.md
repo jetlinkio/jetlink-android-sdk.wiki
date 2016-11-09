@@ -44,3 +44,6 @@ Just call JetLinkChatActivity and it will open a ready-to-use chat screen;
     Intent intent = new Intent(MainActivity.this, JetLinkChatActivity.class);
     startActivity(intent);
 ```
+
+
+![](https://public.jetlink.io/files/assets/images/toolkit/android-chat.jpeg)
