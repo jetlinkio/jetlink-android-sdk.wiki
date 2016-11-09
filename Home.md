@@ -1,10 +1,6 @@
 # Jetlink Android SDK
 ![Jetlink](https://app.jetlink.io/Assets/custom/img/jetlink_logo.png)
 
-## Instant customer service and commerce with messaging
-
-### Jetlink is the easiest way to connect with your customers for selling and support
-
 ------------------------------------------------------------------------------------
 
 # JetLink Android SDK Integration Steps
