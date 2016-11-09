@@ -1,4 +1,4 @@
-# JETLINK ANDROID SDK
+# Jetlink Android SDK
 ![Jetlink](https://app.jetlink.io/Assets/custom/img/jetlink_logo.png)
 
 ## Instant customer service and commerce with messaging
