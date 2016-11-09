@@ -1,7 +1,7 @@
 With just a few parameters ou can completely change look and feel of JetLink Chat Activity.
 
 
-`
+```
         JetLinkUIProperties uiProperties = new JetLinkUIProperties();
         uiProperties.setBackgroundColor(Color.WHITE);
         uiProperties.setIncomingMessageBackgroundColor(Color.WHITE);
@@ -14,4 +14,4 @@ With just a few parameters ou can completely change look and feel of JetLink Cha
 
         jetlinkConfig.setJetLinkUIProperties(uiProperties);
         JetLinkApp.getInstance(getApplicationContext()).init(jetlinkConfig);
-`
+```
