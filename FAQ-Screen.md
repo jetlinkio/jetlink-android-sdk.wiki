@@ -6,8 +6,8 @@ You should  define questions and answers using JetLink Admin Console and then ca
 
 ````
 
-    JetlinkConfig jetlinkConfig = new JetlinkConfig("<YOUR-APP-ID>", "<YOUR-APP-KEY>");
-    JetLinkApp.getInstance(getApplicationContext()).init(jetlinkConfig);
+   JetlinkConfig jetlinkConfig = new JetlinkConfig("<YOUR-APP-ID>", "<YOUR-APP-KEY>");
+   JetLinkApp.getInstance(getApplicationContext()).init(jetlinkConfig);
 
 
    Intent intent = new Intent(MainActivity.this, FaqActivity.class);
