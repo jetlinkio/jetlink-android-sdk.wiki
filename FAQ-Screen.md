@@ -17,6 +17,6 @@ You should  define questions and answers using JetLink Admin Console and then ca
 
 After that, FAQ screen will appear and list all the questions and answers which are defined by you from JetLink Admin Console.
 
-![](https://public.jetlink.io/files/assets/images/toolkit/android-faq1.jpeg)
+![](https://public.jetlink.io/files/assets/images/toolkit/android-faq1-1.jpeg)
 
-![](https://public.jetlink.io/files/assets/images/toolkit/android-faq2.jpeg)
+![](https://public.jetlink.io/files/assets/images/toolkit/android-faq2-1.jpeg)
