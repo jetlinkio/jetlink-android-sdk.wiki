@@ -46,4 +46,4 @@ Just call JetLinkChatActivity and it will open a ready-to-use chat screen;
 ```
 
 
-![](https://public.jetlink.io/files/assets/images/toolkit/android-chat.jpeg)
+![](https://public.jetlink.io/files/assets/images/toolkit/android-chat-1.jpeg)
