@@ -6,7 +6,7 @@
 
 ```
 dependencies {
-    compile ('com.veslabs.jetlink:jetlinklibrary:1.0.6@aar')
+    compile ('com.veslabs.jetlink:jetlinklibrary:1.0.7@aar')
     compile 'com.squareup.retrofit:retrofit:1.9.0'
 
 }
@@ -22,7 +22,7 @@ Don't forget to replace the <YOUR-APP-ID> and <YOUR-APP-KEY> in the following co
 
 ```
     JetlinkConfig jetlinkConfig = new JetlinkConfig("<YOUR-APP-ID>", "<YOUR-APP-KEY>");
-    JetLinkApp.getInstance(getApplicationContext()).init(jetlinkConfig);
+   
 ```
 
 
@@ -35,6 +35,7 @@ You can send basic user information at the beginning to give you more context on
 	user.setName("Tom");
 	user.setSurname("Cruise");
 	JetLinkApp.getInstance(getApplicationContext()).setUser(user);
+        JetLinkApp.getInstance(getApplicationContext()).init(jetlinkConfig);
 ```
 
 
