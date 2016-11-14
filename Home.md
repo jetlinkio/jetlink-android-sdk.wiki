@@ -6,7 +6,9 @@
 
 ```
 dependencies {
-    compile 'com.veslabs.jetlink:jetlinklibrary:1.0.0'
+    compile ('com.veslabs.jetlink:jetlinklibrary:1.0.6@aar')
+    compile 'com.squareup.retrofit:retrofit:1.9.0'
+
 }
 ```
 
