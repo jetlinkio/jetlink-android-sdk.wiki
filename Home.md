@@ -41,7 +41,7 @@ You can send basic user information at the beginning to give you more context on
 ### 4. 
  Call init() method of JetlinkApp to make network calls.
 ```
-        JetLinkApp.getInstance(getApplicationContext()).init(jetlinkConfig);
+    JetLinkApp.getInstance(getApplicationContext()).init(jetlinkConfig);
 ```
 
 ### 5. Call the Chat Activity
