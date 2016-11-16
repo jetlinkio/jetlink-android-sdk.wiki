@@ -35,11 +35,16 @@ You can send basic user information at the beginning to give you more context on
 	user.setName("Tom");
 	user.setSurname("Cruise");
 	JetLinkApp.getInstance(getApplicationContext()).setUser(user);
+        
+```
+
+### 4. 
+ Call init() method of JetlinkApp to make network calls.
+```
         JetLinkApp.getInstance(getApplicationContext()).init(jetlinkConfig);
 ```
 
-
-### 4. Call the Chat Activity
+### 5. Call the Chat Activity
 
 Just call JetLinkChatActivity and it will open a ready-to-use chat screen;
 
