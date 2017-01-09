@@ -4,11 +4,11 @@ If you haven’t already integrated FCM, do so by following the instructions [he
 After following FCM steps for integration, follow these 3 steps to connect Hotline and FCM.
 
 ## Step 1: Enter your FCM Server Key To Jetlink Admin Console
-We assume you have created a Firebase app for your Android app (as we mentioned above). Now, on Firebase console go to Settings -> Cloud Messaging. You will see Server Key which is a very long string.
+We assume you have created a Firebase app for your Android app (as we mentioned above). Now, on Firebase console go to **Settings -> Cloud Messaging**. You will see **Server Key** which is a very long string.
 
-Copy Server key from Firebase console. Go to admin console of Jetlink (app.jetlink.io). Login with your credentials. 
+Copy Server key from **Firebase **console. Go to **admin console of Jetlink** ([app.jetlink.io](app.jetlink.io)). Login with your credentials. 
 
-On the left menu, click on Mobile SDK, then select Android tab. Then paste you server key to regarding textbox and click on SAVE button.
+On the left menu, click on **Mobile SDK**, then select **Android **tab. Then paste you server key to regarding textbox and click on **SAVE **button.
  
 
 
