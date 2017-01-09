@@ -13,19 +13,45 @@ On the left menu, click on **Mobile SDK** , then select **Android** tab. Then pa
 ![Jetlink FCM Integration](https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/serverkey.png)
 
 ## Step 2: Send Registration Token
-For this step, you have to write a Service that implements FirebaseInstanceIdService.java class of Firebase.
-In the app’s implementation of  FirebaseInstanceIdService, send the token to Jetlink as follows
+For this step, you have to write a **Service** that implements **FirebaseInstanceIdService.java** class of Firebase.
+In the app’s implementation of  **FirebaseInstanceIdService**, send the token to Jetlink as follows
 
 ```
 
-@Override
-public void onTokenRefresh() {
-    String token = FirebaseInstanceId.getInstance().getToken();
-    JetlinkApp.getInstance(getApplicationContext()).updateFcmRegistrationToken(token);
+public class MyFirebaseInstanceIDService extends FirebaseInstanceIdService {
+   
+           @Override
+           public void onTokenRefresh() {
+               String token = FirebaseInstanceId.getInstance().getToken();
+               JetlinkApp.getInstance(getApplicationContext()).updateFcmRegistrationToken(token);
+           }
+
 }
 
 ```
 
 Hence, your server key will be stored to the Jetlink's cloud messaging database.
 
-Step 3: Handle FCM Message
+## Step 3: Handle FCM Message
+For this step, you have to write a **Service** that implements **FirebaseMessagingService.java** class of Firebase.
+In the app’s implementation of  **FirebaseMessagingService**, pass the RemoteMessage object to Jetlink if it is a Jetlink notification. 
+
+```
+public class MyFirebaseMessagingService extends FirebaseMessagingService {
+  
+    @Override
+    public void onMessageReceived(RemoteMessage remoteMessage) {
+        Log.e(TAG, "From: " + remoteMessage.getFrom());
+
+        if (remoteMessage == null)
+            return;
+
+        // Check if message contains a data payload.
+        if (remoteMessage.getData().size() > 0) {
+            Log.e(TAG, "Data Payload: " + remoteMessage.getData().toString());
+            JetlinkApp.getInstance(getApplicationContext()).handleFcmNotificationMessage(remoteMessage);
+        }
+    }
+
+}
+```
