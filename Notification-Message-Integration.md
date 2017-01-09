@@ -10,7 +10,7 @@ Copy Server key from **Firebase console** . Go to **admin console of Jetlink** (
 
 On the left menu, click on **Mobile SDK** , then select **Android** tab. Then paste you server key to regarding textbox and click on **SAVE** button.
  
-
+![Jetlink FCM Integration](https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/serverkey.png)
 
 ## Step 2: Send Registration Token
 In the app’s implementation of  FirebaseInstanceIdService, send the token to Jetlink as follows
