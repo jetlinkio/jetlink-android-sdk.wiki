@@ -6,10 +6,12 @@ After following FCM steps for integration, follow these 2 steps to connect Hotli
 ## Step 1: Send Registration Token
 In the app’s implementation of  FirebaseInstanceIdService, send the token to Jetlink as follows
 
-`
+```
+
 @Override
 public void onTokenRefresh() {
     String token = FirebaseInstanceId.getInstance().getToken();
-     JetlinkApp.getInstance(getApplicationContext()).updateFcmRegistrationToken(token);
+    JetlinkApp.getInstance(getApplicationContext()).updateFcmRegistrationToken(token);
 }
-`
+
+```
