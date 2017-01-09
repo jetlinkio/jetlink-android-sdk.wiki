@@ -1,4 +1,4 @@
-You need to integrate Firebase Cloud Messaging (FCM) into your app in order to get messages while your app is killed. Because this mechanism uses push messages to trigger Jetlink and Jetlink works with Firebase Cloud Messaging System of Google.
+You need to integrate Firebase Cloud Messaging (FCM) into your app in order to get messages while your app is killed. Because this mechanism uses push messages to trigger Jetlink and Jetlink works with **Firebase Cloud Messaging** System of Google.
 
 If you haven’t already integrated FCM, do so by following the instructions [here](https://firebase.google.com/docs/cloud-messaging/android/client). 
 After following FCM steps for integration, follow these 3 steps to connect Hotline and FCM.
