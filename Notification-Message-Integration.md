@@ -13,6 +13,7 @@ On the left menu, click on **Mobile SDK** , then select **Android** tab. Then pa
 ![Jetlink FCM Integration](https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/serverkey.png)
 
 ## Step 2: Send Registration Token
+For this step, you have to write a Service that implements FirebaseInstanceIdService.java class of Firebase.
 In the app’s implementation of  FirebaseInstanceIdService, send the token to Jetlink as follows
 
 ```
@@ -24,5 +25,7 @@ public void onTokenRefresh() {
 }
 
 ```
+
+Hence, your server key will be stored to the Jetlink's cloud messaging database.
 
 Step 3: Handle FCM Message
