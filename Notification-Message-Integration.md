@@ -61,3 +61,5 @@ public class MyFirebaseMessagingService extends FirebaseMessagingService {
 ![Quick Reply Notification](https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/device-2017-01-13-165639.png)
 
 ![Quick Reply Notification](https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/device-2017-01-13-165819.png)
+
+<img src="https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/device-2017-01-13-165819.png" width="48">
