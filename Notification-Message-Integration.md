@@ -61,3 +61,6 @@ public class MyFirebaseMessagingService extends FirebaseMessagingService {
 <img src="https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/device-2017-01-13-165639.png" width="350">
 
 <img src="https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/device-2017-01-13-165819.png" width="350">
+
+## VIDEO TUTORIAL
+<iframe width="560" height="315" src="https://www.youtube.com/embed/-m2MoRdYfgM" frameborder="0" allowfullscreen></iframe>
