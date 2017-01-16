@@ -65,4 +65,4 @@ public class MyFirebaseMessagingService extends FirebaseMessagingService {
 ## VIDEO TUTORIAL
 Altough we have clearly explained everthing, a video tutorial may still be helpful.
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/-m2MoRdYfgM/0.jpg)](https://www.youtube.com/watch?v=-m2MoRdYfgM)
+[![IMAGE ALT TEXT HERE](https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/jetlink_Youtube_Video.PNG)](https://www.youtube.com/watch?v=-m2MoRdYfgM)
