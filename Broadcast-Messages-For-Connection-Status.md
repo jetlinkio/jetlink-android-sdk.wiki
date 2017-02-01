@@ -29,3 +29,7 @@ In one of your activities, just register this Broadcast.
      LocalBroadcastManager.getInstance(getApplicationContext()).registerReceiver(jetLinkAuthenticationReceiver, new IntentFilter(KEY_JETLINK_AUTHENTICATION_BROADCAST));
 
 ```
+
+That'a all!.  From now, ayntime connection status is changed, you will be notified via boradcasts.
+
+Have Fun!
