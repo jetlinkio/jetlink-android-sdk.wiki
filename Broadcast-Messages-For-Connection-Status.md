@@ -3,7 +3,8 @@ When Jetlink library's connection status is changed, it sends a broadcast. We me
 In such a case you may want to disable your chat button or give a message to user or do something else. All you need to do is to register a broadcast for Jetlink authentication broadcasts.
 
 
-`    public static final String KEY_XMPP_AUTHENTICATED = "KEY_XMPP_AUTHENTICATED";
+```    
+    public static final String KEY_XMPP_AUTHENTICATED = "KEY_XMPP_AUTHENTICATED";
 
     private class JetLinkBroadcastReceiver extends BroadcastReceiver {
         @Override
@@ -19,4 +20,4 @@ In such a case you may want to disable your chat button or give a message to use
         }
     }
 
-`
+```
