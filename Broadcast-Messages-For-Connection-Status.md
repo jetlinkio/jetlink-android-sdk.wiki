@@ -21,3 +21,11 @@ In such a case you may want to disable your chat button or give a message to use
     }
 
 ```
+
+In one of your activities, just register this Broadcast.
+
+```
+     JetLinkBroadcastReceiver jetLinkAuthenticationReceiver = new JetLinkBroadcastReceiver();
+     LocalBroadcastManager.getInstance(getApplicationContext()).registerReceiver(jetLinkAuthenticationReceiver, new IntentFilter(KEY_JETLINK_AUTHENTICATION_BROADCAST));
+
+```
