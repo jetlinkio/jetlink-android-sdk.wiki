@@ -6,8 +6,9 @@
 
 ```
 dependencies {
-    compile ('com.veslabs.jetlink:jetlinklibrary:1.0.7@aar')
-    compile 'com.squareup.retrofit:retrofit:1.9.0'
+     compile('com.veslabs.jetlink:jetlinklibrary:1.1.5@aar') {
+        transitive = true
+    }
 
 }
 ```
