@@ -6,7 +6,7 @@
 
 ```
 dependencies {
-     compile('com.veslabs.jetlink:jetlinklibrary:1.1.5@aar') {
+     compile('com.veslabs.jetlink:jetlinklibrary:1.1.8@aar') {
         transitive = true
     }
 
