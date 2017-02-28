@@ -46,10 +46,12 @@ public class MyFirebaseMessagingService extends FirebaseMessagingService {
         if (remoteMessage == null)
             return;
 
-        // Check if message contains a data payload.
-        if (remoteMessage.getData().size() > 0) {
-            Log.e(TAG, "Data Payload: " + remoteMessage.getData().toString());
+
+        if(JetlinkApp.isJetlinkNotification(remoteMessage)){
+            Log.d(TAG, "Data Payload: " + remoteMessage.getData().toString());
             JetlinkApp.getInstance(getApplicationContext()).handleFcmNotificationMessage(remoteMessage);
+        }else{
+            //this's not a Jetlink message. Do whatever you want.
         }
     }
 
