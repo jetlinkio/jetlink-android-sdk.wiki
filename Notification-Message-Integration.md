@@ -10,29 +10,10 @@ Copy Server key from **Firebase console** . Go to **admin console of Jetlink** (
 
 On the left menu, click on **Mobile SDK** , then select **Android** tab. Then paste you server key to regarding textbox and click on **SAVE** button.
  
-![Jetlink FCM Integration](https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/serverkey.png)
+![Jetlink FCM Integration](https://app.jetlink.io/assets/img/android-sdk-help.png)
 
-## Step 2: Send Registration Token
-For this step, you have to write a **Service** that implements **FirebaseInstanceIdService.java** class of Firebase.
-In the app’s implementation of  **FirebaseInstanceIdService**, send the token to Jetlink as follows
 
-```
-
-public class MyFirebaseInstanceIDService extends FirebaseInstanceIdService {
-   
-           @Override
-           public void onTokenRefresh() {
-               String token = FirebaseInstanceId.getInstance().getToken();
-               JetlinkApp.getInstance(getApplicationContext()).updateFcmRegistrationToken(token);
-           }
-
-}
-
-```
-
-Hence, your server key will be stored to the Jetlink's cloud messaging database.
-
-## Step 3: Handle FCM Message
+## Step 2: Handle FCM Message
 For this step, you have to write a **Service** that implements **FirebaseMessagingService.java** class of Firebase.
 In the app’s implementation of  **FirebaseMessagingService**, pass the RemoteMessage object to Jetlink if it is a Jetlink notification. 
 
@@ -55,6 +36,12 @@ public class MyFirebaseMessagingService extends FirebaseMessagingService {
         }
     }
 
+    @Override
+    public void onNewToken(String token) {
+        super.onNewToken(token)
+        JetlinkApp.getInstance(applicationContext).updateFcmRegistrationToken(token)
+    }
+
 }
 ```
 
@@ -62,11 +49,9 @@ public class MyFirebaseMessagingService extends FirebaseMessagingService {
 
 |<img src="https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/device-2017-01-13-165639.png" width="300">|<img src="https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/device-2017-01-13-165819.png" width="300">|
 
-
-
-
-
+<!--
 ## VIDEO TUTORIAL
 Altough we have clearly explained everthing, a video tutorial may still be helpful.
 
 [![IMAGE ALT TEXT HERE](https://github.com/jetlinkio/jetlink-android-sdk/blob/master/app/src/main/res/mipmap-hdpi/jetlink_Youtube_Video.png)](https://www.youtube.com/watch?v=-m2MoRdYfgM)
+-->
